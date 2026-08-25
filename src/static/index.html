@@ -19,6 +19,18 @@
           <!-- Activities will be loaded here -->
           <p>Carregando atividades...</p>
         </div>
+        <template id="activity-card-template">
+          <article class="activity-card">
+            <h4 data-field="name"></h4>
+            <p data-field="description"></p>
+            <p><strong>Schedule:</strong> <span data-field="schedule"></span></p>
+            <p><strong>Availability:</strong> <span data-field="availability"></span></p>
+            <div class="participants-section">
+              <h5>Participants</h5>
+              <ul class="participants-list"></ul>
+            </div>
+          </article>
+        </template>
       </section>
 
       <section id="signup-container">
